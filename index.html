@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matias Schmidt // ART</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+
+<body>
+  <div id="app">
+    <nav class="top-nav">
+      <div class="logo">SCHMIDT // ART</div>
+      <button id="lang-toggle" class="lang-btn">EN</button>
+    </nav>
+
+    <header class="hero">
+      <h1 id="header-title" class="glitch-text">MATIAS SCHMIDT</h1>
+      <p id="header-subtitle">Sydney / Argentina - Arte Contemporáneo</p>
+    </header>
+
+    <main class="gallery-container">
+      <!-- grid populated by js -->
+      <div id="gallery-grid" class="gallery"></div>
+    </main>
+
+    <!-- LIGHTBOX -->
+    <div id="lightbox" class="lightbox">
+      <button id="lightbox-close" class="lightbox-close">&times;</button>
+      <img id="lightbox-img" src="" alt="Full View">
+    </div>
+
+    <footer class="footer">
+      <p id="footer-text">© 2024 - Todos los derechos reservados</p>
+    </footer>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+
+</html>
